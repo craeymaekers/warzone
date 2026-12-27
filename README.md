@@ -4,7 +4,9 @@ Turn-based artillery for 2 to 4 players on one screen. Worms-style, but with act
 
 ## Play
 
-Open `dist/bug-warzone.html` in a browser. That single file is the whole game: no install, no server, works offline.
+**[Play it in your browser](https://craeymaekers.github.io/warzone/)**
+
+Or download `dist/bug-warzone.html` and open it. That single file is the whole game: no install, no server, works offline.
 
 | Control | Does |
 | --- | --- |
@@ -36,6 +38,8 @@ npm run build   # writes dist/bug-warzone.html
 npm test        # plays bot matches on every map and fires every weapon (needs Playwright)
 npm run dev     # serves the unbundled source on http://localhost:8080
 ```
+
+The web page is served by GitHub Pages from the root of this branch, so every push updates it.
 
 Commit `dist/` after building, so the playable file always matches the source.
 
