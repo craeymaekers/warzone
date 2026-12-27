@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Bug Warzone</title>
+<meta name="claude:search" content="Bug Warzone is a turn-based artillery game for 2 to 4 players sharing one screen, in the style of Worms. Players pick teams of worms, cockroaches, beetles and other cartoon bugs, then take turns blowing up destructible gardens, cellars, kitchens and compost heaps with slingshots, bazookas and holy avocados. Bots can fill empty seats. Colourful cartoon art with sarcastic speech bubbles.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="./src/styles.css">
+</head>
+<body>
+<canvas id="stage" aria-label="Game view"></canvas>
+
+<main id="title" class="screen" hidden>
+  <div class="cover">
+    <div class="cover-in">
+      <h1><span>Bug</span><span>Warzone</span></h1>
+      <p>Tiny soldiers. Household weapons. Terrible attitudes. For 2 to 4 players on one screen.</p>
+      <div class="cover-go"><button class="btn big" id="go-setup">Play</button><button class="btn plain" id="go-help">How to play</button></div>
+    </div>
+    <div class="strike" aria-hidden="true"></div>
+  </div>
+</main>
+
+<main id="setup" class="screen" hidden>
+  <div class="setup-in">
+    <header><h2>Pick your pests</h2><p>Each player gets a matchbox of bugs. Set any box to a bot if you’re short of friends.</p></header>
+    <section id="boxes" aria-label="Teams"></section>
+    <section class="lower">
+      <div class="maps"><h3>Battlefield</h3><div id="maps"></div><button class="btn plain small" id="reroll">Shuffle layouts</button></div>
+      <div class="rules"><h3>Rules</h3><div id="rules"></div></div>
+      <div class="start"><button class="btn big" id="start">Start the war</button><button class="btn plain small" id="back">Back</button></div>
+    </section>
+  </div>
+</main>
+
+<div id="hud" hidden>
+  <div id="teams"></div>
+  <div id="clock"><b></b><span></span></div>
+  <div id="topright"><div id="wind"><span>Wind</span><i><u></u></i><b></b></div><button class="icon" id="mute" aria-label="Mute sound"></button><button class="icon" id="pause" aria-label="Pause"><svg viewBox="0 0 24 24"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></button></div>
+  <button id="weapon" aria-label="Open the arsenal"><canvas width="116" height="116"></canvas><span><b></b><em></em><small></small></span><kbd>Q</kbd></button>
+  <div id="fuse" hidden><span>Fuse</span></div>
+  <div id="fuel" hidden><span>Soda</span><i><u></u></i></div>
+  <div id="drawer" hidden><div class="grid"></div><p class="info"></p></div>
+  <div id="ready" hidden></div>
+  <div id="toasts" aria-live="polite"></div>
+  <div id="pad"><div><button data-hold="left" aria-label="Walk left"><svg viewBox="0 0 24 24"><path d="M16 4v16L5 12z"/></svg></button><button data-hold="right" aria-label="Walk right"><svg viewBox="0 0 24 24"><path d="M8 4v16l11-8z"/></svg></button></div><div><button data-hold="jump" aria-label="Jump"><svg viewBox="0 0 24 24"><path d="M4 16h16L12 5z"/></svg></button><button data-hold="fire" class="fire" aria-label="Fire">Fire</button></div></div>
+</div>
+
+<div id="meme" hidden></div>
+<div id="modal" hidden></div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+{
+  "name": "bug-warzone",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Turn-based artillery game with bugs, bazookas and bad attitudes. 2-4 players, one screen.",
+  "type": "module",
+  "scripts": {
+    "dev": "esbuild --servedir=. --serve=8080",
+    "build": "node build.mjs",
+    "test": "node test/play.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}
